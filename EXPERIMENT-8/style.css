@@ -1,0 +1,12 @@
+/*EXPERIMENT NO 8*/
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    height: 200px;
+    width: 700px;
+    border: 2px solid black;
+    margin: 30px auto;
+}
+
