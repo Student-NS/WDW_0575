@@ -22,3 +22,29 @@
     box-sizing: border-box;
 }
 
+.circle {
+    background-color: #087df5;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+}
+
+h3 {
+    color: black;
+    font-size: 12px;
+    text-align: center;
+    margin: 8px 0 5px;
+}
+
+p {
+    color: gray;
+    font-size: 9px;
+    text-align: center;
+    margin: 3px;
+}
