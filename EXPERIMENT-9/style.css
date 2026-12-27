@@ -38,3 +38,15 @@ h2 {
     font-weight: bold;
     color: #047af8;
 }
+/* Tablet */
+@media screen and (max-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* Mobile */
+@media screen and (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
