@@ -1,0 +1,17 @@
+/*EXPERIMENT NO 7*/
+div{
+    height: 180px;
+    width: 700px;
+    margin: auto;
+    border: 1px solid black;
+}
+header{
+    background-color: gainsboro;
+    height: 35px;
+    text-align: center;
+    margin: 2px;
+    line-height: 35px;
+}
+span{
+    color:red;
+}
