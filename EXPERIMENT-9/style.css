@@ -11,3 +11,18 @@ h2 {
     grid-template-columns: repeat(4, 1fr);
     gap: 20px;
 }
+.card {
+    text-align: center;
+    padding: 16px;
+    box-shadow: 0 0 8px #cccccc;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #e1e0e0;
+}
+.card img {
+    height: 120px;
+    width: 100%;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    object-fit: contain;
+}
